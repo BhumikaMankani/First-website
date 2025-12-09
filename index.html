@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BentoBliss</title>
+    <link rel="icon" href="Images/favicon.avif" type="icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Wendy+One&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+</head>
+
+<body>
+    <header>
+        <section class="announcement-bar">
+          <div class="container">
+            <h2 class="announcement-heading">welcome to our store</h2>
+          </div>
+        </section>
+        <div class="container">
+<div class="sticky-header">
+    <div class="header">
+        <div class="header-logo">
+            <div class="logo">
+                <img src="Images/BoxBliss_01 2.png" alt="logo" class="image">
+            </div>
+        </div>
+        <nav>
+            <ul class="h-menu">
+                <li><a href="#" class="h-menu-link">home</a></li>
+                <div class="dropdown">
+                    <li><a href="#" class="h-menu-link active">shop all<span id="toggle"><svg width="12" height="7"
+                                    viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11 1L6 6L1 1" stroke="#FAA230" stroke-width="1.8"
+                                        stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span></a></li>
+                    <div class="dropdown-content">
+                        <li><a href="#" class="dropdown-menu">faq</a></li>
+                        <li><a href="#" class="dropdown-menu">about us</a></li>
+                        <li><a href="#" class="dropdown-menu">contact</a></li>
+                    </div>
+                </div>
+                <li><a href="#" class="h-menu-link">sale</a></li>
+                <li><a href="#" class="h-menu-link">about us</a></li>
+                <li><a href="#" class="h-menu-link">support</a></li>
+                <div class="close-menu"><button type="button" id="close" class="close">&#10006;</button></div>
+            </ul>
+            <div class="mobile-nav">
+                <button type="button" id="show-menu"><i class="fa-solid fa-bars"></i></button>
+            </div>
+
+        </nav>
+        <div class="h-icon">
+            <a href="#" class="icon"><svg width="22" height="21" viewBox="0 0 22 21" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M9.32078 17.4487C13.9162 17.4487 17.6416 13.7233 17.6416 9.12791C17.6416 4.53247 13.9162 0.807129 9.32078 0.807129C4.72534 0.807129 1 4.53247 1 9.12791C1 13.7233 4.72534 17.4487 9.32078 17.4487Z"
+                        stroke="white" stroke-width="1.5" stroke-linejoin="round" />
+                    <mask id="path-2-inside-1_2355_261" fill="white">
+                        <path
+                            d="M20.5757 20.085C20.7978 20.2945 21.1477 20.2844 21.3573 20.0624C21.5668 19.8404 21.5619 19.4854 21.34 19.2758L20.5757 20.085ZM21.34 19.2758L15.8189 13.7455L14.8908 14.7186L20.5757 20.085L21.34 19.2758Z" />
+                    </mask>
+                    <path
+                        d="M20.5757 20.085C20.7978 20.2945 21.1477 20.2844 21.3573 20.0624C21.5668 19.8404 21.5619 19.4854 21.34 19.2758L20.5757 20.085ZM21.34 19.2758L15.8189 13.7455L14.8908 14.7186L20.5757 20.085L21.34 19.2758Z"
+                        fill="#625F5F" />
+                    <path
+                        d="M20.7947 18.7609L20.0305 19.57L21.121 20.6L21.8852 19.7908L20.7947 18.7609ZM20.5757 20.085L19.5461 21.1758L19.5464 21.176L20.5757 20.085ZM21.3573 20.0624L22.4478 21.0924L22.4483 21.0918L21.3573 20.0624ZM21.34 19.2758L20.2784 20.3356L20.294 20.3512L20.31 20.3664L21.34 19.2758ZM15.8189 13.7455L16.8804 12.6857L15.7943 11.5978L14.7334 12.7102L15.8189 13.7455ZM14.8908 14.7186L13.8053 13.6833L12.7647 14.7744L13.8611 15.8094L14.8908 14.7186ZM19.5464 21.176C20.3708 21.9538 21.6696 21.9164 22.4478 21.0924L20.2668 19.0325C20.6258 18.6524 21.2248 18.6351 21.6051 18.9939L19.5464 21.176ZM22.4483 21.0918C23.2079 20.2868 23.2131 18.9817 22.3699 18.1853L20.31 20.3664C19.9107 19.9892 19.9257 19.394 20.2663 19.0331L22.4483 21.0918ZM22.4015 18.2161L16.8804 12.6857L14.7573 14.8052L20.2784 20.3356L22.4015 18.2161ZM14.7334 12.7102L13.8053 13.6833L15.9763 15.7538L16.9043 14.7807L14.7334 12.7102ZM13.8611 15.8094L19.5461 21.1758L21.6054 18.9942L15.9204 13.6278L13.8611 15.8094Z"
+                        fill="white" mask="url(#path-2-inside-1_2355_261)" />
+                </svg>
+            </a>
+            <a href="#" class="icon"><svg width="21" height="21" viewBox="0 0 21 21" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M13.1025 10.7505L12.7866 10.2315C12.5821 10.356 12.4698 10.589 12.4998 10.8266C12.5297 11.064 12.6963 11.2618 12.9254 11.3317L13.1025 10.7505ZM7.42373 10.7505L7.60095 11.3317C7.82997 11.2618 7.99658 11.064 8.0266 10.8266C8.05649 10.589 7.94421 10.356 7.73968 10.2315L7.42373 10.7505ZM15.124 6.07605C15.124 7.83567 14.1894 9.37754 12.7866 10.2315L13.4185 11.2695C15.1684 10.2042 16.3392 8.27716 16.3392 6.07605H15.124ZM10.2632 1.21521C12.9477 1.21521 15.124 3.39148 15.124 6.07605H16.3392C16.3392 2.72035 13.6189 0 10.2632 0V1.21521ZM5.4023 6.07605C5.4023 3.39148 7.57858 1.21521 10.2632 1.21521V0C6.90744 0 4.18709 2.72035 4.18709 6.07605H5.4023ZM7.73968 10.2315C6.3369 9.37754 5.4023 7.83568 5.4023 6.07605H4.18709C4.18709 8.27716 5.3579 10.2042 7.1078 11.2695L7.73968 10.2315ZM7.24653 10.1692C3.41042 11.339 0.521532 14.6802 0.0134284 18.7631L1.21933 18.9132C1.66726 15.3138 4.21608 12.3638 7.60095 11.3317L7.24653 10.1692ZM0.0134284 18.7631C-0.120864 19.8422 0.773069 20.6586 1.75667 20.6586V19.4434C1.398 19.4434 1.18786 19.1662 1.21933 18.9132L0.0134284 18.7631ZM1.75667 20.6586H18.7697V19.4434H1.75667V20.6586ZM18.7697 20.6586C19.7533 20.6586 20.6472 19.8422 20.5129 18.7631L19.3069 18.9132C19.3384 19.1662 19.1283 19.4434 18.7697 19.4434V20.6586ZM20.5129 18.7631C20.0048 14.6802 17.1159 11.339 13.2797 10.1692L12.9254 11.3317C16.3102 12.3638 18.859 15.3138 19.3069 18.9132L20.5129 18.7631Z"
+                        fill="white" />
+                </svg>
+            </a>
+            <a href="#" class="icon"><svg width="20" height="22" viewBox="0 0 20 22" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M6.54723 7.66667H4.06943C3.50681 7.66667 3.02665 8.05934 2.93415 8.59511L1.01594 19.7062C0.899022 20.3834 1.44 21 2.15121 21H17.8488C18.56 21 19.101 20.3834 18.9841 19.7062L17.0659 8.59511C16.9734 8.05934 16.4932 7.66667 15.9306 7.66667H13.4528M6.54723 7.66667H13.4528M6.54723 7.66667C6.16359 6.18519 5.3963 1 10 1C14.6037 1 13.8364 6.18519 13.4528 7.66667"
+                        stroke="white" stroke-width="1.4" stroke-linejoin="round" />
+                </svg>
+            </a>
+        </div>
+    </div>
+</div>
+        </div>
+    </header>
+    <main>
+        <section>
+            <div class="relative">
+                <div class="bg-image">
+                    <!-- <img src="Images/Group 35 (1) 1 (1).png" alt="background-image" class="image-f d-show m-hide">
+                    <img src="Images/Group 39.png" alt="" class="image-f d-hide m-show"> -->
+                <div class="container">
+                    <div class="center-content text-center">
+                        <div class="center-content-heading">
+                            <h2 class="mobile-fs">hydrate in style</h2>
+                        </div>
+                        <div class="center-content-para">
+                            <p> Our Premium LUNCH BAG & BOTTLE BUNDLE</p>
+                        </div>
+                        <div class="center-content-btn"><a href="#" class="button">shop now</a></div>
+                    </div>
+                    <div class="slider">
+                       <span class="slide active-slide"></span>
+                       <span class="slide"></span>
+                       <span class="slide"></span>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class=" ">
+            <div class="container">
+                <div class="categories-section">
+                    <div class="section-heading text-center">
+                        <h2 class="mobile-fs">our categories</h2>
+                    </div>
+                        <div class="row-6 m-top">
+                            <div class="col-2 col-tb-2 col-sm-2">
+                                <div class="text-center col-2-content">
+                                    <div class="circle color-1">
+                                        <div class="circle-2">
+                                            <div class="circle-inner-image image-1">
+                                                <img src="Images/07 1.png" alt="Drink bottles" class="image">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="c-name text-center">
+                                        <p>Drink bottles</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-2 col-tb-2 col-sm-2">
+                                <div class="text-center col-2-content">
+                                    <div class="circle color-2">
+                                         <div class="circle-2">
+                                            <div class="circle-inner-image image-2">
+                                                <img src="Images/carnationbumpers_1a259dd8-dbd7-4434-bfd5-26180d72c1a3 1.png" alt="Drink" class="image">
+                                            </div>
+                                         </div></div>
+                                         <div class="c-name text-center">
+                                            <p>Drink</p>
+                                        </div>
+                                </div>
+                            </div>
+                            <div class="col-2 col-tb-2 col-sm-2">
+                                <div class="text-center col-2-content">
+                                    <div class="circle color-3">
+                                         <div class="circle-2">
+                                            <div class="circle-inner-image image-3">
+                                                <img src="Images/07 2.png" alt="Carry" class="image">
+                                            </div>
+                                         </div></div>
+                                         <div class="c-name text-center">
+                                            <p>Carry</p>
+                                        </div>
+                                </div>
+                            </div>
+                            <div class="col-2 col-tb-2 col-sm-2">
+                                <div class="text-center col-2-content">
+                                    <div class="circle color-4">
+                                        <div class="circle-2">
+                                            <div class="circle-inner-image image-4">
+                                                <img src="Images/Untitled-1 1.png" alt="lunch boxes" class="image">
+                                            </div>
+                                        </div></div>
+                                        <div class="c-name text-center">
+                                            <p>lunch boxes</p>
+                                        </div>
+                                </div>
+                            </div>
+                            <div class="col-2 col-tb-2 col-sm-2 mobile-hide">
+                                <div class="text-center col-2-content">
+                                    <div class="circle color-5">
+                                        <div class="circle-2">
+                                            <div class="circle-inner-image image-5">
+                                                <img src="Images/BoxBliss (1) 1.png" alt="Eat" class="image">
+                                            </div>
+                                        </div></div>
+                                        <div class="c-name text-center">
+                                            <p>Eat</p>
+                                        </div>
+                                </div>
+                            </div>
+                            <div class="col-2 col-tb-2 col-sm-2 tab-hide">
+                                <div class="text-center col-2-content">
+                                    <div class="circle color-6">
+                                         <div class="circle-2">
+                                            <div class="circle-inner-image image-6">
+                                                <img src="Images/05 1.png" alt="Tumblers" class="image">
+                                            </div>
+                                         </div></div>
+                                         <div class="c-name text-center">
+                                            <p>Tumblers</p>
+                                        </div>
+                                </div>
+                            </div>
+                        </div>
+
+                </div>
+            </div>
+        </section>
+         <section class="relative">
+            <div class="relative">
+                <div class="container">
+                    <div class="group-2">
+                        <div class="group-2-content">
+                            <div class="row">
+                                <div class="col-55">
+                                    <div class="left-content">
+                                        <div class="center-content-heading">
+                                            <h2 class="mobile-fs">SILICONE DRINK BOTTLE</h2>
+                                        </div>
+                                        <div class="left-content-para">
+                                            <p> Drinks remain cool for up to 12 hours, without condensation building on the exterior.
+                                                Made from quality 18/8 grade stainless steel inside and out, this Oasis Challenger is
+                                                highly-resistant to rust, is odourless, BPA-free, and built to last a lifetime.</p>
+                                        </div>
+                                        <div class="left-content-list">
+                                            <div class="list-image">
+                                                <span class="svg-icon"><svg width="29" height="30" viewBox="0 0 29 30" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M7.13801 23.0834C7.81243 23.0834 8.35916 22.5367 8.35916 21.8623C8.35916 21.1878 7.81243 20.6411 7.13801 20.6411C6.46359 20.6411 5.91687 21.1878 5.91687 21.8623C5.91687 22.5367 6.46359 23.0834 7.13801 23.0834Z"
+                                                            stroke="white" stroke-width="2" stroke-miterlimit="10" />
+                                                        <path
+                                                            d="M10.827 16.9777V4.67628C10.8236 3.70009 10.4334 2.76504 9.74193 2.07597C9.05045 1.3869 8.11405 0.999994 7.13785 1C6.16284 1 5.22776 1.38732 4.53833 2.07676C3.84889 2.7662 3.46157 3.70127 3.46157 4.67628V16.9777C2.42897 17.7509 1.66592 18.8294 1.28056 20.0605C0.895203 21.2916 0.907093 22.6128 1.31454 23.8367C1.72199 25.0607 2.50433 26.1253 3.55068 26.8798C4.59702 27.6343 5.85429 28.0403 7.14428 28.0403C8.43426 28.0403 9.69153 27.6343 10.7379 26.8798C11.7842 26.1253 12.5666 25.0607 12.974 23.8367C13.3815 22.6128 13.3934 21.2916 13.008 20.0605C12.6226 18.8294 11.8596 17.7509 10.827 16.9777Z"
+                                                            stroke="white" stroke-width="2" stroke-miterlimit="10" />
+                                                        <path d="M7.13782 14.4967V20.6281" stroke="white" stroke-width="2"
+                                                            stroke-miterlimit="10" />
+                                                        <path d="M21.8687 9.58643V16.9518" stroke="white" stroke-width="2"
+                                                            stroke-miterlimit="10" />
+                                                        <path d="M24.3239 7.13159L21.8688 9.58673L19.4136 7.13159" stroke="white"
+                                                            stroke-width="2" stroke-miterlimit="10" />
+                                                        <path d="M19.4136 19.4072L21.8688 16.952L24.3239 19.4072" stroke="white"
+                                                            stroke-width="2" stroke-miterlimit="10" />
+                                                        <path d="M25.5451 13.2756H18.1797" stroke="white" stroke-width="2"
+                                                            stroke-miterlimit="10" />
+                                                        <path d="M28 15.7307L25.5449 13.2627L28 10.8204" stroke="white" stroke-width="2"
+                                                            stroke-miterlimit="10" />
+                                                        <path d="M15.7373 10.8204L18.1796 13.2627L15.7373 15.7307" stroke="white"
+                                                            stroke-width="2" stroke-miterlimit="10" />
+                                                        <path
+                                                            d="M21.8687 14.497C22.5431 14.497 23.0899 13.9502 23.0899 13.2758C23.0899 12.6014 22.5431 12.0547 21.8687 12.0547C21.1943 12.0547 20.6476 12.6014 20.6476 13.2758C20.6476 13.9502 21.1943 14.497 21.8687 14.497Z"
+                                                            stroke="white" stroke-width="2" stroke-miterlimit="10" />
+                                                    </svg>
+                                                </span>
+                                                <li>Stays cold</li>
+                                            </div>
+                                            <div class="list-image">
+                                                <span class="svg-icon">
+                                                    <svg width="22" height="31" viewBox="0 0 22 31" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M1 9.52844H20.9" stroke="white" stroke-width="2" stroke-linecap="round" />
+                                                        <path
+                                                            d="M3.95162 11.0511C3.89285 10.2284 4.54457 9.52844 5.3695 9.52844H16.5306C17.3555 9.52844 18.0072 10.2284 17.9484 11.0511L16.7301 28.1083C16.6769 28.8521 16.0579 29.4284 15.3122 29.4284H6.5878C5.84212 29.4284 5.22316 28.8521 5.17 28.1083L3.95162 11.0511Z"
+                                                            stroke="white" stroke-width="2" />
+                                                        <path d="M10.95 5.26429V2.42143C10.95 1.63639 11.5864 1 12.3714 1H14.5036"
+                                                            stroke="white" stroke-width="2" stroke-linecap="round" />
+                                                        <path
+                                                            d="M4.34145 6.46619C4.45567 5.78078 5.04869 5.27844 5.74355 5.27844H16.1281C16.8229 5.27844 17.416 5.78078 17.5302 6.46619L18.043 9.54273H3.82867L4.34145 6.46619Z"
+                                                            stroke="white" stroke-width="2" />
+                                                    </svg>
+
+                                                </span>
+                                                <li>stylish and reusable drink bottle </li>
+                                            </div>
+                                            <div class="list-image">
+                                                <span class="svg-icon">
+                                                    <svg width="23" height="32" viewBox="0 0 23 32" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M17.7281 30.9999H4.59444C3.14974 30.9999 1.96771 29.8568 1.96771 28.4596V10.6774H20.3548V28.4596C20.3548 29.8568 19.1728 30.9999 17.7281 30.9999Z"
+                                                            stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"
+                                                            stroke-linejoin="round" />
+                                                        <path
+                                                            d="M7.35081 1H3.54032V4.62903C2.14315 4.62903 1 5.71774 1 7.04839V10.6774H21.3226V7.04839C21.3226 5.71774 20.1794 4.62903 18.7823 4.62903H11.1613C9.00202 4.62903 7.35081 3.05645 7.35081 1Z"
+                                                            stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"
+                                                            stroke-linejoin="round" />
+                                                    </svg>
+
+                                                </span>
+                                                <li>Double wall vacuum insulated</li>
+
+                                            </div>
+                                            <div class="left-content-btn"><a href="#" class="button">shop now</a></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-45">
+                                    <div class="left-side-content image-back-t">
+                                        <img src="Images/Group_28.png" alt="girl" class="image-p">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="po-absolute-2">
+                <img src="Images/Back-Pack 1 (1).png" alt="Bag">
+            </div>
+        </section>
+        <section class=" ">
+            <div class="container">
+                <div class="column-2">
+                    <div class="section-heading text-center">
+                        <h2 class="mobile-fs">shop by look</h2>
+                    </div>
+                    <div class="row-3 product-section">
+                        <div class="col-30 col-sm-3">
+                            <div class="bg-color relative">
+                                <div class="o-hidden">
+                                    <img src="Images/8659_GREEN_2 1.png" alt="product" class="animation_2 image">
+                                </div>
+                                <div class="description">
+                                    <a class="p-des" href="#">Oasis Challanger Insulated 550ML
+                                        Drink Bottle </a>
+                                    <p class="p-price"><span>from</span> $20.66</p>
+                                </div>
+                                <div class="product-icons">
+                                    <div class="top-po">
+                                        <a href="#" class="search Ellipse"><svg width="22" height="21" viewBox="0 0 22 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M9.32078 17.4487C13.9162 17.4487 17.6416 13.7233 17.6416 9.12791C17.6416 4.53247 13.9162 0.807129 9.32078 0.807129C4.72534 0.807129 1 4.53247 1 9.12791C1 13.7233 4.72534 17.4487 9.32078 17.4487Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"></path>
+                                            <mask id="path-2-inside-1_2355_261" fill="white">
+                                                <path d="M20.5757 20.085C20.7978 20.2945 21.1477 20.2844 21.3573 20.0624C21.5668 19.8404 21.5619 19.4854 21.34 19.2758L20.5757 20.085ZM21.34 19.2758L15.8189 13.7455L14.8908 14.7186L20.5757 20.085L21.34 19.2758Z"></path>
+                                            </mask>
+                                            <path d="M20.5757 20.085C20.7978 20.2945 21.1477 20.2844 21.3573 20.0624C21.5668 19.8404 21.5619 19.4854 21.34 19.2758L20.5757 20.085ZM21.34 19.2758L15.8189 13.7455L14.8908 14.7186L20.5757 20.085L21.34 19.2758Z" fill="#625F5F"></path>
+                                            <path d="M20.7947 18.7609L20.0305 19.57L21.121 20.6L21.8852 19.7908L20.7947 18.7609ZM20.5757 20.085L19.5461 21.1758L19.5464 21.176L20.5757 20.085ZM21.3573 20.0624L22.4478 21.0924L22.4483 21.0918L21.3573 20.0624ZM21.34 19.2758L20.2784 20.3356L20.294 20.3512L20.31 20.3664L21.34 19.2758ZM15.8189 13.7455L16.8804 12.6857L15.7943 11.5978L14.7334 12.7102L15.8189 13.7455ZM14.8908 14.7186L13.8053 13.6833L12.7647 14.7744L13.8611 15.8094L14.8908 14.7186ZM19.5464 21.176C20.3708 21.9538 21.6696 21.9164 22.4478 21.0924L20.2668 19.0325C20.6258 18.6524 21.2248 18.6351 21.6051 18.9939L19.5464 21.176ZM22.4483 21.0918C23.2079 20.2868 23.2131 18.9817 22.3699 18.1853L20.31 20.3664C19.9107 19.9892 19.9257 19.394 20.2663 19.0331L22.4483 21.0918ZM22.4015 18.2161L16.8804 12.6857L14.7573 14.8052L20.2784 20.3356L22.4015 18.2161ZM14.7334 12.7102L13.8053 13.6833L15.9763 15.7538L16.9043 14.7807L14.7334 12.7102ZM13.8611 15.8094L19.5461 21.1758L21.6054 18.9942L15.9204 13.6278L13.8611 15.8094Z" fill="white" mask="url(#path-2-inside-1_2355_261)"></path>
+                                        </svg>
+                                        </a>
+                                    </div>
+                                    <div class="top-po-2">
+                                        <button class="add Ellipse" type="button"><svg width="17" height="17" viewBox="0 0 17 17"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M16.3734 7.86988V9.35712L0.656905 9.39732V7.91008L16.3734 7.86988ZM9.29896 16.4717H7.81172L7.77153 0.755261H9.25877L9.29896 16.4717Z"
+                                                    fill="white" />
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-70 col-sm-3">
+                            <div class="relative o-hidden">
+                                <img src="Images/Rectangle 21.png" alt="rectangle" class="image animation_2">
+                                <div class="top-center">
+                                  <a href="#" class="map">  <img src="Images/Mask group.png" alt="icon"></a>
+                                </div>
+                                <div class="bottom-left">
+                                  <a href="#" class="map">  <img src="Images/Mask group.png" alt="icon"></a>
+                                </div>
+                                <div class="bottom-right">
+                                   <a href="#" class="map"> <img src="Images/Mask group.png" alt="icon"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="relative">
+            <div class="container relative">
+                <div class="row-2 top-bottom">
+                    <div class="col-6 col-sm-6 relative">
+                        <div class="outside-border relative">
+                            <div class="relative d-flex">
+                              <div class="dekstop m-hide">
+                                <img src="Images/Rectangle 42.png" alt="background" class="image-f">
+                                <div class="po-absolute">
+                                    <img src="Images/img 2.png" alt="" class="image-f">
+                                </div>
+                              </div>
+                               <div class="mobile m-show d-hide">
+                                <img src="Images/Rectangle 133.png" alt="background" class="image-f">
+                                <div class="image-center">
+                                    <img src="Images/img 2.png" alt="" class="image-f">
+                                </div>
+                               </div>
+                            </div>
+                            <div class="left m-width">
+                                <h2 class="left-heading">To fit the OmieBox
+                                    UP only
+                                </h2>
+                                <p class="left-paragraph">
+                                    Create additional sections within your
+                                    OmieBox UP side compartments using
+                                    an OmieBox Spare Divider.
+                                </p>
+                                <div class="left-button">
+                                    <a href="#" class="btn-1">shop now</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-6 relative">
+                        <div class="outside-border relative">
+                            <div class="d-flex">
+                            <img src="Images/Union (4).png" alt="background" class="image-f d-show m-hide">
+                            <img src="Images/omiepurplecarry 1.png" alt="background" class="image-f d-hide m-show">
+
+                            </div>
+                            <div class="left m-width-2">
+                                <h2 class="left-heading">perfectly designed
+                                    lunch bag</h2>
+                                    <p class="left-paragraph">New from Omie comes the perfectly
+                                        designed lunch bag to fit your OmieBox
+                                        plus snacks!</p>
+                                        <div class="left-button">
+                                            <a href="#" class="btn-1">shop now</a>
+                                        </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="top-right-image">
+                <img src="Images/7481014 5.png" alt="clouds">
+            </div>
+            <div class="bottom-left-image">
+                <img src="Images/7481014 6.png" alt="clouds">
+            </div>
+        </section>
+       <section class="section-background relative">
+            <div class="container">
+             <div class="group-4">
+                <div class="row">
+                    <div class="col-6-s relative">
+                        <div class="left-image">
+                            <img src="Images/Group 80.png" alt="lunchbox" class="image">
+                        </div>
+                    </div>
+                    <div class="col-6-s">
+                        <div class="right-content">
+                            <div class="right-content-heading">
+                                <h2 class="mobile-fs">OmieBox V2 is HERE!!</h2>
+                            </div>
+                            <div class="right-content-paragraph">
+                                <p>A little larger than the original and with an updated seal, all compartments are
+                                    now leakproof and the new colours, Oh My!
+                                    </p>
+                                    <p class="top">Finally - you can send your little one’s favourite meals to school and be confident
+                                        that it’ll look and taste great. Whether it’s mac & cheese or chicken noodle soup,
+                                        we promise to protect all the love and hard work you put into every meal.</p>
+                            </div>
+                            <div class="right-content-btn">
+                                <a href="#" class="button-2">shop now</a>
+                            </div>
+                        </div>
+                    </div>
+                   </div>
+             </div>
+            </div>
+                <div class="container absolute">
+                    <img src="Images/textimage2 1.png" alt="girl">
+                </div>
+        </section>
+         <section>
+                <div class="container relative">
+             <div class="group-5">
+                <div class="row">
+                    <div class="col-6-s">
+                     <div class="left-image-2">
+                         <img src="Images/Group 79.png" alt="mask image" class="image">
+                     </div>
+                    </div>
+                    <div class="col-6-s">
+                     <div class="right-content-2">
+                         <div class="center-content-heading">
+                             <h2 class="mobile-fs">Snackle Box</h2>
+                         </div>
+                         <div class="right-content-paragraph-2">
+                             <p class="max-w">the much loved original Snackle Box, with 24 individual compartments to fill
+                                 with your favourite treats, and removable dividers to create a completely
+                                 customise-able snack storage box.
+                                </p>
+                                <p> Featuring a secure snap-lock lid to ensure your snacks stay fresh and organised,
+                                 even during the bumpiest rides! Perfect for travel, family outings, picnics and road
+                                 trips. </p>
+                         </div>
+                         <div class="right-content-btn-2">
+                             <a href="#" class="button">shop now</a>
+                         </div>
+                     </div>
+                  </div>
+             </div>
+                </div>
+            </div>
+        </section>
+        <section class=" ">
+            <div class="container">
+                <div class="column-5 relative">
+                    <div class="section-heading text-center">
+                        <h2 class="mobile-fs">top product</h2>
+                    </div>
+                    <div class="row-5 product-section">
+                        <div class="col-5 col-tb-5 col-sm-5">
+                            <div class="product-content relative">
+                                <div class="product-image">
+                                    <img src="Images/image-1.png" alt="bottle" class="animation_2">
+                                </div>
+                                <div class="p-description">
+                                    <div class="color-picker">
+                                        <a href="#" class="custom-radio color-11"></a>
+                                    </div>
+                                    <a class="p-des" href="#">Oasis Insulated Sports Bottle
+                                        With Sipper 780ml </a>
+                                    <p class="p-price"><span>from</span> $20.66</p>
+                                </div>
+                                <div class="product-icons">
+                                    <div class="top-po">
+                                        <a href="#" class="search Ellipse"><svg width="22" height="21" viewBox="0 0 22 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M9.32078 17.4487C13.9162 17.4487 17.6416 13.7233 17.6416 9.12791C17.6416 4.53247 13.9162 0.807129 9.32078 0.807129C4.72534 0.807129 1 4.53247 1 9.12791C1 13.7233 4.72534 17.4487 9.32078 17.4487Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"></path>
+                                            <mask id="path-2-inside-1_2355_261" fill="white">
+                                                <path d="M20.5757 20.085C20.7978 20.2945 21.1477 20.2844 21.3573 20.0624C21.5668 19.8404 21.5619 19.4854 21.34 19.2758L20.5757 20.085ZM21.34 19.2758L15.8189 13.7455L14.8908 14.7186L20.5757 20.085L21.34 19.2758Z"></path>
+                                            </mask>
+                                            <path d="M20.5757 20.085C20.7978 20.2945 21.1477 20.2844 21.3573 20.0624C21.5668 19.8404 21.5619 19.4854 21.34 19.2758L20.5757 20.085ZM21.34 19.2758L15.8189 13.7455L14.8908 14.7186L20.5757 20.085L21.34 19.2758Z" fill="#625F5F"></path>
+                                            <path d="M20.7947 18.7609L20.0305 19.57L21.121 20.6L21.8852 19.7908L20.7947 18.7609ZM20.5757 20.085L19.5461 21.1758L19.5464 21.176L20.5757 20.085ZM21.3573 20.0624L22.4478 21.0924L22.4483 21.0918L21.3573 20.0624ZM21.34 19.2758L20.2784 20.3356L20.294 20.3512L20.31 20.3664L21.34 19.2758ZM15.8189 13.7455L16.8804 12.6857L15.7943 11.5978L14.7334 12.7102L15.8189 13.7455ZM14.8908 14.7186L13.8053 13.6833L12.7647 14.7744L13.8611 15.8094L14.8908 14.7186ZM19.5464 21.176C20.3708 21.9538 21.6696 21.9164 22.4478 21.0924L20.2668 19.0325C20.6258 18.6524 21.2248 18.6351 21.6051 18.9939L19.5464 21.176ZM22.4483 21.0918C23.2079 20.2868 23.2131 18.9817 22.3699 18.1853L20.31 20.3664C19.9107 19.9892 19.9257 19.394 20.2663 19.0331L22.4483 21.0918ZM22.4015 18.2161L16.8804 12.6857L14.7573 14.8052L20.2784 20.3356L22.4015 18.2161ZM14.7334 12.7102L13.8053 13.6833L15.9763 15.7538L16.9043 14.7807L14.7334 12.7102ZM13.8611 15.8094L19.5461 21.1758L21.6054 18.9942L15.9204 13.6278L13.8611 15.8094Z" fill="white" mask="url(#path-2-inside-1_2355_261)"></path>
+                                        </svg>
+                                        </a>
+                                    </div>
+                                    <div class="top-po-2">
+                                        <button class="add Ellipse" type="button"><svg width="17" height="17" viewBox="0 0 17 17"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M16.3734 7.86988V9.35712L0.656905 9.39732V7.91008L16.3734 7.86988ZM9.29896 16.4717H7.81172L7.77153 0.755261H9.25877L9.29896 16.4717Z"
+                                                    fill="white" />
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-5 col-tb-5 col-sm-5 sm-2hide">
+                            <div class="product-content relative">
+                                <div class="product-image">
+                                    <img src="Images/image-3.png" alt="grren bottle" class="animation_2">
+                                </div>
+                                <div class="p-description">
+                                    <div class="color-picker">
+                                        <a href="#" class="custom-radio color-12"><img src="Images/Ellipse 18.png"
+                                                alt="" class="image"></a>
+                                    </div>
+                                    <a href="#" class="p-des">
+                                        Oasis Insulated Sports Bottle
+                                        With Sipper 780ml
+                                    </a>
+                                    <p class="p-price"><span>from</span> $22.46
+                                    </p>
+                                </div>
+                                <div class="product-icons">
+                                    <div class="top-po">
+                                        <a href="#" class="search Ellipse"><svg width="22" height="21" viewBox="0 0 22 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.32078 17.4487C13.9162 17.4487 17.6416 13.7233 17.6416 9.12791C17.6416 4.53247 13.9162 0.807129 9.32078 0.807129C4.72534 0.807129 1 4.53247 1 9.12791C1 13.7233 4.72534 17.4487 9.32078 17.4487Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"></path>
+                            <mask id="path-2-inside-1_2355_261" fill="white">
+                                <path d="M20.5757 20.085C20.7978 20.2945 21.1477 20.2844 21.3573 20.0624C21.5668 19.8404 21.5619 19.4854 21.34 19.2758L20.5757 20.085ZM21.34 19.2758L15.8189 13.7455L14.8908 14.7186L20.5757 20.085L21.34 19.2758Z"></path>
+                            </mask>
+                            <path d="M20.5757 20.085C20.7978 20.2945 21.1477 20.2844 21.3573 20.0624C21.5668 19.8404 21.5619 19.4854 21.34 19.2758L20.5757 20.085ZM21.34 19.2758L15.8189 13.7455L14.8908 14.7186L20.5757 20.085L21.34 19.2758Z" fill="#625F5F"></path>
+                            <path d="M20.7947 18.7609L20.0305 19.57L21.121 20.6L21.8852 19.7908L20.7947 18.7609ZM20.5757 20.085L19.5461 21.1758L19.5464 21.176L20.5757 20.085ZM21.3573 20.0624L22.4478 21.0924L22.4483 21.0918L21.3573 20.0624ZM21.34 19.2758L20.2784 20.3356L20.294 20.3512L20.31 20.3664L21.34 19.2758ZM15.8189 13.7455L16.8804 12.6857L15.7943 11.5978L14.7334 12.7102L15.8189 13.7455ZM14.8908 14.7186L13.8053 13.6833L12.7647 14.7744L13.8611 15.8094L14.8908 14.7186ZM19.5464 21.176C20.3708 21.9538 21.6696 21.9164 22.4478 21.0924L20.2668 19.0325C20.6258 18.6524 21.2248 18.6351 21.6051 18.9939L19.5464 21.176ZM22.4483 21.0918C23.2079 20.2868 23.2131 18.9817 22.3699 18.1853L20.31 20.3664C19.9107 19.9892 19.9257 19.394 20.2663 19.0331L22.4483 21.0918ZM22.4015 18.2161L16.8804 12.6857L14.7573 14.8052L20.2784 20.3356L22.4015 18.2161ZM14.7334 12.7102L13.8053 13.6833L15.9763 15.7538L16.9043 14.7807L14.7334 12.7102ZM13.8611 15.8094L19.5461 21.1758L21.6054 18.9942L15.9204 13.6278L13.8611 15.8094Z" fill="white" mask="url(#path-2-inside-1_2355_261)"></path>
+                        </svg>
+                                        </a>
+                                    </div>
+                                    <div class="top-po-2">
+                                        <button type="button" class="add Ellipse"><svg width="17" height="17" viewBox="0 0 17 17"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M16.3734 7.86988V9.35712L0.656905 9.39732V7.91008L16.3734 7.86988ZM9.29896 16.4717H7.81172L7.77153 0.755261H9.25877L9.29896 16.4717Z"
+                                                    fill="white" />
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-5 col-tb-5 col-sm-5 sm-hide">
+                            <div class="product-content relative">
+                                <div class="product-image">
+                                    <img src="Images/image-2.png" alt="product" class="animation_2">
+                                </div>
+                                <div class="p-description">
+                                    <div class="color-picker">
+                                        <a href="#" class="custom-radio color-13"></a>
+                                    </div>
+                                    <a href="#" class="p-des">Oasis Insulated Sports Bottle
+                                        With Sipper 780ml </a>
+                                    <p class="p-price"><span>from</span> $22.46</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-5 col-tb-5 col-sm-5 mobile-dn">
+                            <div class="product-content relative">
+                                <div class="product-image">
+                                    <img src="Images/image-4.png" alt="product" class="animation_2">
+                                </div>
+                                <div class="p-description">
+                                    <div class="color-picker">
+                                        <a href="#" class="custom-radio color-14"></a>
+                                    </div>
+                                    <a href="#" class="p-des">Oasis Insulated Sports Bottle
+                                        With Sipper 780ml</a>
+                                    <p class="p-price"><span>from</span> $22.46</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-5 col-tb-5 col-sm-5 tablet-dn">
+                            <div class="product-content relative">
+                                <div class="product-image product-image-mw">
+                                    <img src="Images/8896-3_NEONPINK_2 (3) (1).png" alt="product" class="animation_2">
+                                </div>
+                                <div class="p-description">
+                                    <div class="color-picker">
+                                        <a href="#" class="custom-radio color-15"></a>
+                                    </div>
+                                    <a href="#" class="p-des">Oasis Insulated Sports Bottle
+                                        With Sipper 780ml</a>
+                                    <p class="p-price"><span>from</span> $22.46</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slider-btns">
+                       <button type="button" class="previous-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                       <button type="button" class="next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class=" ">
+            <div class="container">
+                <div class="column-4">
+                    <div class="row-4">
+                        <div class="col-3">
+                            <div class="content color-7">
+                                <div class="content-image">
+                                    <img src="Images/9561692.png" alt="free shipping" class="image">
+                                </div>
+                                <div class="content-text">
+                                    <p class="content-b"> Free shipping</p>
+                                    <p class="content-l">Over $99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="content color-8">
+                                <div class="content-image">
+                                    <img src="Images/image 5.png" alt="pricing" class="image">
+                                </div>
+                                <div class="content-text">
+                                    <p class="content-b fs">Competitive pricing</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="content color-9">
+                                <div class="content-image">
+                                    <img src="Images/image 6.png" alt="return policy" class="image">
+                                </div>
+                                <div class="content-text">
+                                    <p class="content-b fs">30 days</p>
+                                    <p class="content-l fs">Return policy</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="content color-10">
+                                <div class="content-image">
+                                    <img src="Images/quality_11705135.png" alt="quality" class="image">
+                                </div>
+                                <div class="content-text">
+                                    <p class="content-b fs">Quality Materials</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class=" ">
+            <div class="container">
+                <div class="newsletter-section">
+                    <h2>Subscribe today and get 10% off your first purchase</h2>
+                    <form action="" method="post">
+                        <div class="form">
+                            <div class="row">
+                                <div class="col-75"> <input type="email" name="email" id="email" class="input-f"
+                                        placeholder="enter your email"></div>
+                                <div class="col-25"> <input type="submit" class="input-f" value="subscribe" id="submit">
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <div class="footet-bg-image relative">
+            <img src="Images/footer-bg-image.png" alt="footer background" class="image-f mobile-image-hidden">
+            <div class="container">
+                <div class="footer">
+                    <div class="row">
+                        <div class="col-3-f col-tb-3 col-sm-3">
+                            <div class="footer-menu">
+                                <h2 class="footer-h">about us</h2>
+                                <div class="footer-menu-links">
+                                    <ul class="f-menu">
+                                        <li><a href="#" class="f-link">Our story</a></li>
+                                        <li><a href="#" class="f-link">FAQ</a></li>
+                                        <li><a href="#" class="f-link">blog</a></li>
+                                        <li><a href="#" class="f-link">Theme features</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4 col-tb-3 col-sm-3">
+                            <div class="footer-menu">
+                                <h2 class="footer-h">customer support</h2>
+                                <div class="footer-menu-links">
+                                    <ul class="f-menu">
+                                        <li><a href="#" class="f-link">Shipping info</a></li>
+                                        <li><a href="#" class="f-link">Refunds & returns</a></li>
+                                        <li><a href="#" class="f-link">Terms & conditions</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3-f col-tb-3 col-sm-3">
+                            <div class="footer-menu">
+                                <h2 class="footer-h">get in touch</h2>
+                                <div class="footer-menu-links">
+                                    <ul class="f-menu">
+                                        <li><a href="#" class="f-link"><span><svg width="16" height="16"
+                                                        viewBox="0 0 16 16" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M14.0169 8.82548C13.8402 8.82548 13.6556 8.76911 13.4789 8.72885C13.1212 8.6498 12.7697 8.54484 12.4271 8.41481C12.0547 8.27892 11.6453 8.28598 11.2777 8.43463C10.9101 8.58328 10.6103 8.86303 10.436 9.22004L10.2594 9.58239C9.47736 9.1461 8.75876 8.60423 8.1237 7.97194C7.49325 7.33503 6.95295 6.61434 6.51793 5.83006L6.85514 5.60459C7.21111 5.42979 7.49005 5.12913 7.63827 4.76047C7.78649 4.39181 7.79353 3.9812 7.65803 3.60765C7.53055 3.26335 7.42594 2.91097 7.3449 2.55281C7.30476 2.37566 7.27264 2.19046 7.24856 2.00526C7.15106 1.43807 6.85484 0.924441 6.41325 0.556856C5.97167 0.18927 5.41373 -0.00811167 4.83991 0.000255499H2.43126C2.08525 -0.00300286 1.74259 0.0685491 1.42662 0.21004C1.11066 0.351531 0.828797 0.559639 0.600233 0.820198C0.371669 1.08076 0.201766 1.38765 0.102091 1.71998C0.00241563 2.05231 -0.0246914 2.40228 0.0226149 2.74606C0.450341 6.11944 1.98649 9.25376 4.38841 11.6539C6.79033 14.0541 9.92112 15.5833 13.2862 16H13.5913C14.1834 16.0009 14.755 15.783 15.1971 15.388C15.4511 15.1602 15.654 14.8809 15.7924 14.5686C15.9308 14.2563 16.0016 13.918 16 13.5763V11.1606C15.9901 10.6013 15.7871 10.0627 15.4254 9.63687C15.0637 9.211 14.5659 8.92422 14.0169 8.82548ZM14.4183 13.6568C14.4182 13.7711 14.3937 13.8841 14.3467 13.9882C14.2996 14.0924 14.231 14.1853 14.1453 14.2607C14.0556 14.3384 13.9507 14.3964 13.8373 14.4311C13.724 14.4658 13.6046 14.4763 13.487 14.462C10.4801 14.0754 7.68712 12.6958 5.54863 10.5408C3.41013 8.3859 2.04781 5.57829 1.67655 2.56086C1.66377 2.44291 1.67497 2.32358 1.70947 2.2101C1.74397 2.09661 1.80106 1.99132 1.87727 1.90058C1.95251 1.81469 2.04512 1.74585 2.14895 1.69864C2.25278 1.65144 2.36544 1.62695 2.47944 1.6268H4.88808C5.07479 1.62264 5.25711 1.68388 5.40365 1.79998C5.55019 1.91609 5.65179 2.0798 5.69096 2.26293C5.72308 2.48302 5.76322 2.70043 5.8114 2.91516C5.90415 3.33962 6.02758 3.75676 6.18072 4.16325L5.05669 4.68664C4.96058 4.73087 4.87413 4.79369 4.8023 4.87152C4.73047 4.94934 4.67468 5.04063 4.63812 5.14014C4.60157 5.23965 4.58497 5.34542 4.58929 5.45138C4.5936 5.55734 4.61875 5.6614 4.66327 5.75759C5.81878 8.23988 7.80836 10.2353 10.2835 11.3941C10.4789 11.4747 10.6982 11.4747 10.8936 11.3941C10.9938 11.3582 11.0858 11.3027 11.1644 11.2308C11.2429 11.1589 11.3065 11.0721 11.3513 10.9754L11.8491 9.84811C12.2641 9.99698 12.6878 10.1207 13.1176 10.2185C13.3317 10.2668 13.5485 10.3071 13.768 10.3393C13.9506 10.3786 14.1138 10.4805 14.2296 10.6274C14.3453 10.7744 14.4064 10.9573 14.4022 11.1445L14.4183 13.6568Z"
+                                                            fill="white" />
+                                                    </svg>
+                                                </span>000-000</a></li>
+                                        <li><a href="#" class="f-link"><span><svg width="16" height="16"
+                                                        viewBox="0 0 16 16" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M14.0456 2.56885H1.95437C0.876776 2.56885 0 3.44562 0 4.52321V11.4766C0 12.5542 0.876776 13.431 1.95437 13.431H14.0456C15.1232 13.431 16 12.5542 16 11.4766V4.52343C16.0002 3.44562 15.1234 2.56885 14.0456 2.56885ZM13.0907 3.84385L8 7.12358L2.90934 3.84385H13.0907ZM14.0456 12.1562H1.95437C1.57973 12.1562 1.275 11.8513 1.275 11.4769V4.55955L7.60666 8.63106C7.61516 8.63637 7.6243 8.63998 7.63301 8.64487C7.64215 8.64997 7.6515 8.65486 7.66085 8.65953C7.70994 8.68482 7.76051 8.70522 7.81215 8.71861C7.81746 8.72009 7.82277 8.72073 7.82809 8.72201C7.88482 8.73539 7.9422 8.74368 7.99957 8.74368H8C8.00042 8.74368 8.00085 8.74368 8.00085 8.74368C8.05822 8.74368 8.1156 8.73561 8.17234 8.72201C8.17765 8.72073 8.18296 8.72009 8.18827 8.71861C8.23991 8.70522 8.29027 8.68482 8.33957 8.65953C8.34892 8.65486 8.35827 8.64997 8.36741 8.64487C8.37612 8.63998 8.38526 8.63637 8.39376 8.63106L14.7254 4.55955V11.4766C14.7252 11.8513 14.4203 12.1562 14.0456 12.1562Z"
+                                                            fill="white" />
+                                                    </svg>
+                                                </span>email us</a></li>
+                                        <li><a href="#" class="f-link"><span><svg width="16" height="15"
+                                                        viewBox="0 0 16 15" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M8 0C3.5888 0 0 2.89761 0 6.45927C0 8.55804 1.23731 10.4948 3.33076 11.7072C3.04031 13.0457 2.3894 13.985 2.38227 13.9952L1.67067 15L2.9049 14.8441C3.04707 14.826 6.35828 14.3934 8.71836 12.8926C10.6565 12.7535 12.4565 12.0526 13.8014 10.9106C15.2192 9.70658 16 8.12577 16 6.45934C16 2.89761 12.4112 0 8 0ZM8.50558 11.8175L8.35503 11.826L8.22983 11.9089C6.8574 12.8178 5.02009 13.322 3.86426 13.5685C4.10672 13.0342 4.36153 12.3239 4.48872 11.5038L4.54816 11.1205L4.19981 10.9405C2.26016 9.93851 1.10212 8.26339 1.10212 6.45927C1.10212 3.49676 4.19651 1.08647 8 1.08647C11.8035 1.08647 14.8979 3.49669 14.8979 6.45927C14.8979 9.26106 12.09 11.6146 8.50558 11.8175Z"
+                                                            fill="white" />
+                                                    </svg>
+                                                </span>live chat</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-icons">
+                                    <h2 class="extra-h">follow us</h2>
+                                    <div class="s-icons">
+                                        <a href="#" class="f-icon insta"><svg width="19" height="19" viewBox="0 0 19 19"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M14.573 3.287C14.3475 3.287 14.1271 3.35386 13.9396 3.47912C13.7522 3.60439 13.6061 3.78243 13.5198 3.99074C13.4335 4.19905 13.4109 4.42826 13.4549 4.6494C13.4989 4.87054 13.6075 5.07367 13.7669 5.2331C13.9263 5.39253 14.1295 5.50111 14.3506 5.54509C14.5717 5.58908 14.801 5.56651 15.0093 5.48022C15.2176 5.39394 15.3956 5.24782 15.5209 5.06035C15.6461 4.87288 15.713 4.65247 15.713 4.427C15.713 4.12465 15.5929 3.83469 15.3791 3.6209C15.1653 3.40711 14.8753 3.287 14.573 3.287ZM18.943 5.586C18.9245 4.79778 18.7769 4.01793 18.506 3.2775C18.2644 2.64398 17.8885 2.07031 17.404 1.596C16.9336 1.10905 16.3586 0.735468 15.7225 0.5035C14.984 0.224353 14.2033 0.0733495 13.414 0.0569999C12.407 -5.30854e-08 12.084 0 9.5 0C6.916 0 6.593 -5.30854e-08 5.586 0.0569999C4.79669 0.0733495 4.01598 0.224353 3.2775 0.5035C2.64259 0.737816 2.06809 1.11108 1.596 1.596C1.10905 2.06642 0.735468 2.64142 0.5035 3.2775C0.224353 4.01598 0.0733495 4.79669 0.0569999 5.586C-5.30854e-08 6.593 0 6.916 0 9.5C0 12.084 -5.30854e-08 12.407 0.0569999 13.414C0.0733495 14.2033 0.224353 14.984 0.5035 15.7225C0.735468 16.3586 1.10905 16.9336 1.596 17.404C2.06809 17.8889 2.64259 18.2622 3.2775 18.4965C4.01598 18.7756 4.79669 18.9267 5.586 18.943C6.593 19 6.916 19 9.5 19C12.084 19 12.407 19 13.414 18.943C14.2033 18.9267 14.984 18.7756 15.7225 18.4965C16.3586 18.2645 16.9336 17.8909 17.404 17.404C17.8906 16.9315 18.2669 16.3573 18.506 15.7225C18.7769 14.9821 18.9245 14.2022 18.943 13.414C18.943 12.407 19 12.084 19 9.5C19 6.916 19 6.593 18.943 5.586ZM17.233 13.3C17.2261 13.903 17.1169 14.5005 16.91 15.067C16.7583 15.4804 16.5147 15.854 16.1975 16.1595C15.8894 16.4735 15.5166 16.7166 15.105 16.872C14.5385 17.0789 13.941 17.1881 13.338 17.195C12.388 17.2425 12.0365 17.252 9.538 17.252C7.0395 17.252 6.688 17.252 5.738 17.195C5.11185 17.2067 4.48837 17.1103 3.895 16.91C3.50149 16.7467 3.14579 16.5041 2.85 16.1975C2.53468 15.8923 2.2941 15.5184 2.147 15.105C1.91506 14.5304 1.78642 13.9193 1.767 13.3C1.767 12.35 1.71 11.9985 1.71 9.5C1.71 7.0015 1.71 6.65 1.767 5.7C1.77126 5.0835 1.8838 4.47255 2.0995 3.895C2.26674 3.49402 2.52345 3.13658 2.85 2.85C3.13862 2.52336 3.49532 2.26394 3.895 2.09C4.47407 1.88104 5.0844 1.77183 5.7 1.767C6.65 1.767 7.0015 1.71 9.5 1.71C11.9985 1.71 12.35 1.71 13.3 1.767C13.903 1.77392 14.5005 1.88313 15.067 2.09C15.4987 2.25022 15.8862 2.5107 16.1975 2.85C16.5088 3.14182 16.7521 3.4986 16.91 3.895C17.1211 4.47349 17.2304 5.08419 17.233 5.7C17.2805 6.65 17.29 7.0015 17.29 9.5C17.29 11.9985 17.2805 12.35 17.233 13.3ZM9.5 4.6265C8.53652 4.62838 7.59521 4.9158 6.79502 5.45245C5.99483 5.98909 5.37166 6.75089 5.00425 7.64157C4.63684 8.53225 4.54169 9.51184 4.7308 10.4566C4.91992 11.4013 5.38482 12.2688 6.06677 12.9494C6.74872 13.6301 7.61711 14.0933 8.56222 14.2805C9.50732 14.4678 10.4867 14.3708 11.3767 14.0016C12.2667 13.6325 13.0272 13.0078 13.5623 12.2066C14.0974 11.4053 14.383 10.4635 14.383 9.5C14.3843 8.85885 14.2587 8.22378 14.0137 7.63131C13.7686 7.03884 13.4088 6.50067 12.955 6.04775C12.5012 5.59483 11.9624 5.23609 11.3694 4.99218C10.7765 4.74827 10.1411 4.62399 9.5 4.6265ZM9.5 12.6635C8.87432 12.6635 8.26269 12.478 7.74245 12.1304C7.22222 11.7827 6.81674 11.2887 6.57731 10.7106C6.33787 10.1326 6.27522 9.49649 6.39729 8.88283C6.51935 8.26917 6.82064 7.70549 7.26307 7.26307C7.70549 6.82064 8.26917 6.51935 8.88283 6.39729C9.49649 6.27522 10.1326 6.33787 10.7106 6.57731C11.2887 6.81674 11.7827 7.22222 12.1304 7.74245C12.478 8.26269 12.6635 8.87432 12.6635 9.5C12.6635 9.91544 12.5817 10.3268 12.4227 10.7106C12.2637 11.0944 12.0307 11.4432 11.7369 11.7369C11.4432 12.0307 11.0944 12.2637 10.7106 12.4227C10.3268 12.5817 9.91544 12.6635 9.5 12.6635Z"
+                                                    fill="#FAA230" />
+                                            </svg>
+                                        </a>
+                                        <a href="#" class="f-icon"><svg width="25" height="25" viewBox="0 0 25 25"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M23.75 0H1.25C0.918479 0 0.600537 0.131696 0.366116 0.366116C0.131696 0.600537 0 0.918479 0 1.25V23.75C0 24.0815 0.131696 24.3995 0.366116 24.6339C0.600537 24.8683 0.918479 25 1.25 25H23.75C24.0815 25 24.3995 24.8683 24.6339 24.6339C24.8683 24.3995 25 24.0815 25 23.75V1.25C25 0.918479 24.8683 0.600537 24.6339 0.366116C24.3995 0.131696 24.0815 0 23.75 0ZM19.6488 10.9062C19.5125 10.9196 19.3757 10.9267 19.2388 10.9275C18.4971 10.9285 17.7669 10.7446 17.1142 10.3926C16.4614 10.0406 15.9066 9.53146 15.5 8.91125V15.7775C15.5002 16.7816 15.2027 17.7632 14.645 18.5982C14.0873 19.4332 13.2945 20.084 12.3669 20.4684C11.4393 20.8527 10.4185 20.9534 9.43373 20.7575C8.44892 20.5617 7.5443 20.0782 6.8343 19.3682C6.1243 18.6582 5.64081 17.7536 5.44498 16.7688C5.24915 15.784 5.34978 14.7632 5.73415 13.8356C6.11851 12.908 6.76934 12.1152 7.60432 11.5575C8.43929 10.9998 9.42091 10.7023 10.425 10.7025C10.5312 10.7025 10.6337 10.7125 10.7387 10.7188V13.2188C10.389 13.1764 10.0343 13.206 9.69647 13.3057C9.3586 13.4055 9.0447 13.5733 8.77406 13.7988C8.50342 14.0243 8.28176 14.3028 8.12269 14.6171C7.96363 14.9314 7.87052 15.275 7.84909 15.6266C7.82766 15.9782 7.87837 16.3305 7.99809 16.6618C8.11782 16.9932 8.30403 17.2965 8.54528 17.5532C8.78654 17.8099 9.07774 18.0146 9.40099 18.1546C9.72424 18.2946 10.0727 18.3671 10.425 18.3675C11.1202 18.3801 11.7926 18.1193 12.2975 17.6413C12.8024 17.1632 13.0996 16.5061 13.125 15.8113L13.15 4.1475H15.5425C15.6517 5.18682 16.1229 6.15466 16.8735 6.88175C17.6241 7.60885 18.6065 8.04892 19.6488 8.125V10.9062Z"
+                                                    fill="white" />
+                                            </svg>
+
+                                        </a>
+                                        <a href="#" class="f-icon"><svg width="25" height="25" viewBox="0 0 25 25"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M23.625 0H1.375C1.01033 0 0.660591 0.144866 0.402728 0.402728C0.144866 0.660591 0 1.01033 0 1.375V23.625C0 23.8056 0.0355655 23.9844 0.104666 24.1512C0.173766 24.318 0.275048 24.4696 0.402728 24.5973C0.530409 24.725 0.681988 24.8262 0.84881 24.8953C1.01563 24.9644 1.19443 25 1.375 25H13.35V15.3125H10.1V11.5625H13.35V8.75C13.2827 8.0897 13.3606 7.42266 13.5784 6.79567C13.7962 6.16868 14.1485 5.59693 14.6106 5.12051C15.0727 4.6441 15.6335 4.27455 16.2535 4.0378C16.8736 3.80104 17.538 3.70281 18.2 3.75C19.1729 3.74401 20.1454 3.7941 21.1125 3.9V7.275H19.125C17.55 7.275 17.25 8.025 17.25 9.1125V11.525H21L20.5125 15.275H17.25V25H23.625C23.8056 25 23.9844 24.9644 24.1512 24.8953C24.318 24.8262 24.4696 24.725 24.5973 24.5973C24.725 24.4696 24.8262 24.318 24.8953 24.1512C24.9644 23.9844 25 23.8056 25 23.625V1.375C25 1.19443 24.9644 1.01563 24.8953 0.84881C24.8262 0.681988 24.725 0.530409 24.5973 0.402728C24.4696 0.275048 24.318 0.173766 24.1512 0.104666C23.9844 0.0355655 23.8056 0 23.625 0Z"
+                                                    fill="white" />
+                                            </svg>
+                                        </a>
+                                        <a href="#" class="f-icon"><svg width="25" height="25" viewBox="0 0 25 25"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M21.7957 0H3.20411C1.44365 0 0 1.4437 0 3.20422V21.7957C0 23.5564 1.44365 25 3.20411 25H21.7957C23.5563 25 25 23.5564 25 21.7958V3.20422C25 1.4437 23.5563 0 21.7957 0ZM18.9569 11.6294C18.336 14.3519 16.4231 16.2166 13.8293 16.2166C12.7602 16.2166 11.7539 15.6566 11.4095 15.0219C11.4095 15.0219 10.8357 17.2285 10.7139 17.6555C10.2845 19.1617 9.02375 20.6693 8.92547 20.7918C8.85693 20.8779 8.70557 20.8515 8.68953 20.7368C8.66234 20.5461 8.34151 18.6451 8.71937 17.0947C8.90906 16.3158 9.99391 11.873 9.99391 11.873C9.99391 11.873 9.83729 11.5671 9.74453 11.0714C9.69904 10.8351 9.67607 10.595 9.67594 10.3544C9.67594 8.93406 10.5286 7.87479 11.5885 7.87479C12.4878 7.87479 12.9231 8.52938 12.9231 9.31375C12.9231 9.77162 12.7657 10.3498 12.5721 10.9712C12.3958 11.5353 12.1912 12.1353 12.0484 12.7142C11.7996 13.7314 12.576 14.5604 13.6133 14.5604C15.0678 14.5604 16.1547 13.1552 16.5693 11.2332C16.6877 10.6789 16.7514 10.0822 16.7514 9.46344C16.7514 7.36401 15.2906 5.7912 12.6308 5.7912C9.62802 5.7912 7.75422 7.95984 7.75422 10.382C7.75422 10.7155 7.79557 11.0086 7.87036 11.271C7.98255 11.6654 8.16813 11.9884 8.40901 12.2616C8.59266 12.4711 8.61646 12.5543 8.55094 12.7946C8.50182 12.9737 8.39448 13.3968 8.34854 13.5651C8.28297 13.8097 8.08104 13.8946 7.85224 13.8061C6.8925 13.4253 6.28734 12.6006 6.0087 11.5801C5.88573 11.1321 5.8249 10.6467 5.8249 10.1434C5.8249 7.42151 8.19802 4.15714 12.9022 4.15615C16.684 4.15615 19.1743 6.80333 19.1743 9.64625C19.1741 10.3437 19.0991 11.0087 18.9569 11.6294Z"
+                                                    fill="white" />
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-2-f col-tb-3 col-sm-3">
+                            <div class="footer-menu">
+                                <h2 class="footer-h">we accept</h2>
+                                <div class="payment-i">
+                                    <img src="Images/Group 42 (2).png" alt="payment icons" class="image">
+                                </div>
+                                <div class="currency-selector">
+                                    <h2 class="extra-h">currency</h2>
+                                    <div class="selcet-c">
+                                        <div class="flag">
+                                            <img src="Images/flag.png" alt="flag" class="image">
+                                        </div>
+
+                                        <select name="currency" id="currency">
+                                            <option value="india (INR ₹)" id="india">India (INR &#8377;)</option>
+
+                                            <option value="india (INR ₹)" id="india">India (INR &#8377;)</option>
+                                            <option value="india (INR ₹)" id="india">India (INR &#8377;)</option>
+                                            <option value="india (INR ₹)" id="india">India (INR &#8377;)</option>
+                                            <option value="india (INR ₹)" id="india">India (INR &#8377;)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="copyright">
+                        <div class="copyright-content">
+                            <p>© 2024 BentoBliss — Home</p>
+                            <div>
+                                <a href="#" class="policy-links f">Terms of use </a>
+                                <a href="#" class="policy-links s">Privacy Policy </a>
+                                <a href="#" class="policy-links t">Powered by Shopify</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script src="template.js"></script>
+</body>
+
+</html>
